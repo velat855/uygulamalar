@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maaş Kıdem Kira Hesaplama</title>
+<meta name="description" content="Brütten nete maaş, kıdem ve ihbar tazminatı, kira artışı, yıllık izin ve fazla mesai hesaplama uygulaması (Android).">
+<meta name="theme-color" content="#12263f">
+<style>
+  :root { --serit:#12263f; --serit-etiket:#a9b8cc; --metin:#101828; --metin2:#667085; --ayrac:#e4e7ec; --bolum:#f3f5f8; --vurgu:#0b7a4b; --mavi:#1d4ed8; --uyari-bg:#fff6e5; --uyari-kenar:#f5b544; --uyari-yazi:#7a4a00; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:#fff; color:var(--metin); font:16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+  .serit { background:var(--serit); color:#fff; }
+  .serit .ic { max-width:760px; margin:0 auto; padding:40px 20px 36px; }
+  .etiket { color:var(--serit-etiket); font-size:.8rem; font-weight:600; letter-spacing:.08em; text-transform:uppercase; margin:0 0 8px; }
+  h1 { font-size:2rem; line-height:1.2; margin:0 0 10px; }
+  .serit p.alt { margin:0; color:#dbe3ee; max-width:560px; }
+  main { max-width:760px; margin:0 auto; padding:28px 20px 48px; }
+  h2 { font-size:1.15rem; margin:0 0 12px; }
+  ul.ozellik { list-style:none; padding:0; margin:0 0 28px; display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:10px; }
+  ul.ozellik li { background:var(--bolum); border:1px solid var(--ayrac); border-radius:6px; padding:12px 14px; }
+  ul.ozellik strong { display:block; }
+  ul.ozellik span { color:var(--metin2); font-size:.92rem; }
+  .not { background:var(--uyari-bg); border:1px solid var(--uyari-kenar); color:var(--uyari-yazi); border-radius:6px; padding:12px 14px; margin:0 0 28px; font-size:.95rem; }
+  .baglantilar { display:flex; flex-wrap:wrap; gap:10px; margin:0 0 8px; }
+  .dugme { display:inline-block; background:var(--serit); color:#fff; text-decoration:none; font-weight:600; border-radius:6px; padding:11px 18px; }
+  .dugme.ikincil { background:#fff; color:var(--serit); border:1px solid var(--ayrac); }
+  a { color:var(--mavi); }
+  .gizlilik-ozet { color:var(--metin2); font-size:.95rem; }
+  footer { border-top:1px solid var(--ayrac); color:var(--metin2); font-size:.85rem; text-align:center; padding:18px 20px 28px; }
+  @media (max-width:480px) { h1 { font-size:1.6rem; } .serit .ic { padding:32px 18px 28px; } }
+</style>
+</head>
+<body>
+<header class="serit">
+  <div class="ic">
+    <p class="etiket">Android uygulaması</p>
+    <h1>Maaş Kıdem Kira Hesaplama</h1>
+    <p class="alt">Güncel yasal parametrelerle maaş, tazminat ve kira hesaplarını saniyeler içinde yapın. Üyelik yok; hesaplarınız yalnızca telefonunuzda kalır.</p>
+  </div>
+</header>
+<main>
+  <h2>Neler hesaplanır?</h2>
+  <ul class="ozellik">
+    <li><strong>Brütten nete / netten brüte maaş</strong><span>SGK, işsizlik, gelir ve damga vergisi kesintileriyle</span></li>
+    <li><strong>Kıdem ve ihbar tazminatı</strong><span>Tavan ve hizmet süresine göre</span></li>
+    <li><strong>Kira artışı</strong><span>TÜFE 12 aylık ortalama sınırıyla</span></li>
+    <li><strong>Yıllık izin ve fazla mesai</strong><span>Kıdem yılına göre izin günü, saatlik mesai ücreti</span></li>
+  </ul>
+
+  <p class="not"><strong>Resmî kurum değildir.</strong> Bu uygulama hiçbir devlet kurumunu temsil etmez ve onlarla bağlantılı değildir. Sonuçlar bilgilendirme amaçlıdır; kesin tutarlar için işvereninize, mali müşavirinize veya avukatınıza danışın.</p>
+
+  <h2>Gizlilik</h2>
+  <p class="gizlilik-ozet">Uygulama kişisel bilgi istemez; girdiğiniz değerler cihazınızda saklanır. Reklamlar Google AdMob ile gösterilir.</p>
+  <div class="baglantilar">
+    <a class="dugme" href="gizlilik/">Gizlilik Politikası</a>
+  </div>
+</main>
+<footer>© 2026 Maaş Kıdem Kira Hesaplama · <a href="gizlilik/">Gizlilik Politikası</a></footer>
+</body>
+</html>
